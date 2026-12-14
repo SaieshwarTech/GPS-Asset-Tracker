@@ -1,0 +1,13 @@
+Secure GPS Asset Tracker
+========================
+
+   +-----------------+     +-------------------+     +------------------+
+   | GPS (UART)      | --> |      ESP32        | --> | Signed location  |
+   |   (INPUT)       |     |  (controller)     |     |  (OUTPUT/CLOUD)  |
+   +-----------------+     +-------------------+     +------------------+
+                                   |
+                                   v
+                            Wi-Fi / TLS / MQTT
+                                   |
+                                   v
+                        Backend (Node/Express) --> MongoDB --> Dashboard
